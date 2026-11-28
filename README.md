@@ -133,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/ManasPandey2164/Leetcode/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/ManasPandey2164/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ManasPandey2164/Leetcode/tree/master/0268-missing-number) |
 | [0976-largest-perimeter-triangle](https://github.com/ManasPandey2164/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ManasPandey2164/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/ManasPandey2164/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/ManasPandey2164/Leetcode/tree/master/0268-missing-number) |
 | [1720-decode-xored-array](https://github.com/ManasPandey2164/Leetcode/tree/master/1720-decode-xored-array) |
 ## Sorting
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/ManasPandey2164/Leetcode/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/ManasPandey2164/Leetcode/tree/master/0231-power-of-two) |
 ## Breadth-First Search
 |  |
 | ------- |
