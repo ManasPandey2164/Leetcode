@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/ManasPandey2164/Leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1720-decode-xored-array](https://github.com/ManasPandey2164/Leetcode/tree/master/1720-decode-xored-array) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/ManasPandey2164/Leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
+| [2404-most-frequent-even-element](https://github.com/ManasPandey2164/Leetcode/tree/master/2404-most-frequent-even-element) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ManasPandey2164/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ManasPandey2164/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Stack
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/ManasPandey2164/Leetcode/tree/master/0146-lru-cache) |
 | [0268-missing-number](https://github.com/ManasPandey2164/Leetcode/tree/master/0268-missing-number) |
 | [0496-next-greater-element-i](https://github.com/ManasPandey2164/Leetcode/tree/master/0496-next-greater-element-i) |
+| [2404-most-frequent-even-element](https://github.com/ManasPandey2164/Leetcode/tree/master/2404-most-frequent-even-element) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/ManasPandey2164/Leetcode/tree/master/1051-height-checker) |
+| [2404-most-frequent-even-element](https://github.com/ManasPandey2164/Leetcode/tree/master/2404-most-frequent-even-element) |
 ## Bubble Sort
 |  |
 | ------- |
